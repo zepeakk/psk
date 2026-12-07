@@ -211,7 +211,6 @@
       { id: 'jan-05-2027-final', playTitle: '미드나잇 액터뮤지션', date: '2027-01-05', customDateDisplay: 'final', time: '슭지터', event: '부활...', isSpecialRow: true, usePlayColor: true },
       { id: 'jan-06-2027-2000', playTitle: '미드나잇 액터뮤지션', date: '2027-01-06', day: '수', time: '20:00', visitor: '박슬기', man: '김도하', woman: '서채이', p1: '김솔', p2: '김소진', p3: '박영훈', p4: '신은규', pianist: '임지은', event: null },
       { id: 'jan-07-2027-2000', playTitle: '미드나잇 액터뮤지션', date: '2027-01-07', day: '목', time: '20:00', visitor: '박슬기', man: '박유덕', woman: '홍륜희', p1: '양정현', p2: '김소진', p3: '강현동', p4: '김준', pianist: '조재철', event: null },
-      { id: 'jan-09-2027-bday', playTitle: '✦ MUTO 데뷔 ✦', date: '2027-01-08', day: '금', time: '정규앨범 발매', event: '응원합니당♥ ', isSpecialRow: true },
       { id: 'jan-09-2027-bday', playTitle: '✦ ── 슬기 생일 ── ✦', date: '2027-01-09', day: '토', time: 'Happy', event: 'Birthday', isSpecialRow: true },
       { id: 'jan-10-2027-1400', playTitle: '미드나잇 액터뮤지션', date: '2027-01-10', day: '일', time: '14:00', visitor: '박슬기', man: '김태형', woman: '박혜민', p1: '김솔', p2: '정우림', p3: '박영훈', p4: '김준', pianist: '조재철', event: null },
       { id: 'jan-14-2027-2000', playTitle: '미드나잇 액터뮤지션', date: '2027-01-14', day: '목', time: '20:00', visitor: '박슬기', man: '박유덕', woman: '홍륜희', p1: '김솔', p2: '김소진', p3: '박영훈', p4: '신은규', pianist: '임지은', event: null },
@@ -223,7 +222,7 @@
       { id: 'jan-24-2027-1400', playTitle: '미드나잇 액터뮤지션', date: '2027-01-24', day: '일', time: '14:00', visitor: '박슬기', man: '김태형', woman: '박혜민', p1: '양정현', p2: '정우림', p3: '박영훈', p4: '김준', pianist: '김동빈', event: null },
       { id: 'jan-27-2027-1600', playTitle: '미드나잇 액터뮤지션', date: '2027-01-27', day: '수', time: '16:00', visitor: '박슬기', man: '박유덕', woman: '홍륜희', p1: '김솔', p2: '김소진', p3: '강현동', p4: '신은규', pianist: '조재철', event: null },
       { id: 'jan-27-2027-2000', playTitle: '미드나잇 액터뮤지션', date: '2027-01-27', day: '수', time: '20:00', visitor: '박슬기', man: '김태형', woman: '박혜민', p1: '김솔', p2: '김소진', p3: '강현동', p4: '신은규', pianist: '조재철', event: null },
-      { id: 'jan-30-2027-1900', playTitle: '미드나잇 액터뮤지션', date: '2027-01-30', day: '토', time: '19:00', visitor: '박슬기', man: '박유덕', woman: '홍륜희', p1: '김솔', p2: '정우림', p3: '강현동', p4: '신은규', pianist: '임지은', event: '막공' }
+      { id: 'jan-30-2027-1900', playTitle: '미드나잇 액터뮤지션', date: '2027-01-30', day: '토', time: '19:00', visitor: '박슬기', man: '박유덕', woman: '홍륜희', p1: '김솔', p2: '정우림', p3: '강현동', p4: '신은규', pianist: '임지은', event: null }
     ];
 
     const PROFILE_IMAGES = [
@@ -732,8 +731,8 @@
               ))}
             </section>
 
-            {/* 유튜브 카테고리 */}
-            <section className="mb-2">
+            {/* 유튜브 & 2026 박슬기 ARCHIVE 버튼 영역 */}
+            <section className="space-y-2 mb-2">
               <a
                 href="https://www.youtube.com/@seulkimuto"
                 target="_blank"
@@ -753,6 +752,24 @@
                 
                 <span className="text-[10px] bg-white/20 px-2 py-0.5 rounded-full font-bold">
                   이동 &gt;
+                </span>
+              </a>
+
+              <a
+                href="https://zepeakk.github.io/26archive/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center justify-between w-full p-2.5 bg-white/95 text-[#1B3622] rounded-xl shadow-sm border border-[#2D5A38] transition active:scale-95 hover:bg-[#F4F8F5]"
+              >
+                <span className="text-xs font-black tracking-wide pl-1">
+                 ︎ ✴︎ 2026 ARCHIVE...
+                </span>
+                
+                <span className="text-[10px] bg-[#EBF1EC] text-[#2D5A38] px-2 py-0.5 rounded-full font-bold flex items-center space-x-1">
+                  <svg className="w-3 h-3" fill="none" stroke="currentColor" strokeWidth="2.2" viewBox="0 0 24 24">
+                    <path strokeLinecap="round" strokeLinejoin="round" d="M9 19V6l12-3v13M9 19c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2zm12-3c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2zM9 10l12-3" />
+                  </svg>
+                  <span></span>
                 </span>
               </a>
             </section>
@@ -782,7 +799,7 @@
               로 주세요. 
             </p>
             <p className="text-[8px] text-[#527D5C]/80 font-medium">
-              슬기 최고 ♡ <span className="text-[7.5px] text-[#88998C] ml-1">(최종 업데이트: 2026.11.30.)</span>
+              슬기 최고 ♡ <span className="text-[7.5px] text-[#88998C] ml-1">(최종 업데이트: 2026.12.08.)</span>
             </p>
           </footer>
         </div>
